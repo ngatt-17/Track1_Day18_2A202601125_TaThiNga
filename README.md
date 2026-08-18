@@ -16,9 +16,9 @@ Khi học xong các bài dài và nhiều kiến thức khó, học viên gặp 
 * **Option C (AI-generated):** AI tự động lấy toàn bộ highlight/note để đẻ ra bản note có cấu trúc hoàn chỉnh. User bấm nút và ngồi chờ kết quả.
 * **Link Prototype:** [prototype-link.md](./prototype-link.md)
 
-## 4. Đóng góp của tôi trong nhóm
+## 4. Đóng góp của em trong nhóm
 * **Phụ trách Option:** Chịu trách nhiệm thiết kế, code UI và logic cho Option C (AI-generated Personal Notes).
-* **Đóng góp chung:** Cùng nhóm thảo luận Chặng 1, 2, 3 (chốt Hypothesis Problem, lên ý tưởng 3 options và lập bảng Human-AI Decision Table). Xây dựng layout chung (Common Context) để nhóm tái sử dụng.
+* **Đóng góp chung:** Cùng nhóm thảo luận Chặng 1, 2, 3 (chốt Hypothesis Problem, lên ý tưởng 3 options và lập bảng Human-AI Decision Table). Xây dựng layout chung (Common Context) để cả nhóm dùng chung.
 * *(Mai điền tiếp: Facilitation, observation hoặc tổng hợp feedback sau khi test).*
 
 ## 5. Prototype Feedback
@@ -30,6 +30,6 @@ Khi học xong các bài dài và nhiều kiến thức khó, học viên gặp 
 
 ## 6. AI Support Log
 *(Tham khảo file [ai-support-log.md](./ai-support-log.md) để xem chi tiết)*
-* **AI đã giúp gì:** Review độ khác biệt của 3 Options (Chặng 2), dựng khung HTML/CSS và animation giả lập cho prototype Option C (Chặng 4).
-* **Có điểm nào sai/hời hợt:** Hay gợi ý cơ chế giống nhau (toàn tự động hóa hoàn toàn), vẽ vời thêm tính năng thừa không đúng trọng tâm Task, bỏ quên cơ chế Control/Recovery.
-* **Bạn đã tự sửa thế nào:** Tự chốt lại bảng Human-AI Design, tự thêm nút "Sửa thủ công" (Recovery) và luồng hiển thị highlight `<mark>` để minh bạch hóa nguồn dữ liệu (Evidence) trong code prototype.
+* **AI đã giúp gì:** Review hộ xem 3 Options đã đủ khác biệt chưa (Chặng 2), dựng form HTML/CSS với animation loading giả lập cho Option C (Chặng 4).
+* **Có điểm nào sai/hời hợt:** Toàn xúi để AI tự làm hết mọi thứ, vẽ vời thêm tính năng râu ria không đúng trọng tâm Task, bỏ qua mất tiêu cái luồng lùi (Recovery) cho user.
+* **Em đã tự sửa thế nào:** Tự chốt lại bảng Human-AI Design, tự thêm mấy nút "Sửa thủ công" và luồng highlight `<mark>` để chứng minh nguồn dữ liệu (Evidence) cho user.
