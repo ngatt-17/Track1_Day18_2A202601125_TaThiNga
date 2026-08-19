@@ -41,3 +41,20 @@ Nếu có công cụ AI giúp dọn dẹp cái rào cản "tốn thời gian gom
 | **User hiểu capability/limit bằng gì?** | Màn hình nhắc: "Tự tạo nhóm và kéo thả nhé". | Thông báo: "AI sẽ tổ chức lại 5 ý bạn vừa chọn". | Tooltip: "Note được tổng hợp tự động từ 5 highlight của bạn". |
 | **Evidence/uncertainty** | (AI không làm nên không có vụ này) | Các thẻ highlight được gom vô từng mục vẫn giữ nguyên màu gốc để đối chiếu. | Có icon trích dẫn đính kèm vào các câu AI viết để link về nguồn, giữ `<mark>`. |
 | **Control và recovery** | Tự tay xóa tag, gỡ nhóm. | Bấm nút "Sửa cấu trúc" để dựng lại. | Bấm nút Regenerate hoặc nhấp vào text gõ sửa trực tiếp. |
+
+---
+
+## 4. Chuẩn bị Test (Chặng 5)
+
+**Relevant context (Dùng để hỏi Tester trước khi bắt đầu):**
+"Gần đây bạn có học khóa học nào dài, nhiều lý thuyết khó nhằn và phải tốn thời gian gom nhặt highlight lại thành một bản note hoàn chỉnh không?"
+
+**Outcome task (Giao việc cho Tester thao tác trên Prototype):**
+"Trong tình huống này, giả sử bạn vừa học xong bài 'Quy trình thiết kế UX' và đang có 5-6 highlight rời rạc. Hãy dùng thử từng phương án (A, B, C) để gom đống highlight đó lại thành một bản note gọn gàng, có cấu trúc để chuẩn bị ôn thi nhé."
+
+**Observation focus (5 hành vi nhóm cần đặc biệt quan sát):**
+1. **First action:** Tester sẽ bấm vào đâu đầu tiên khi nhìn thấy giao diện? (Tạo folder ở A, hay bấm nhờ AI sắp xếp ở B, hay bấm tạo luôn ở C?)
+2. **Hesitation / Hiểu sai:** Tester có khựng lại ở nút bấm nào không? Có tưởng AI ở Option C sẽ tự làm nhưng lại đi tìm nút chọn dữ liệu không?
+3. **Evidence read/ignored:** Ở Option B và C, tester có thực sự đọc phần đánh dấu màu vàng để đối chiếu nguồn, hay cứ mặc định tin AI rồi bỏ qua?
+4. **Correction/recovery:** Nếu giả lập AI phân loại sai ý, tester chọn cách bấm Regenerate hay tự tay edit?
+5. **Option được chọn và trade-off:** Cuối cùng họ thích cách nào nhất? Họ chấp nhận tốn công (A), tốn công xíu để định hướng (B), hay chịu rủi ro sai sót để đổi lấy tốc độ (C)?

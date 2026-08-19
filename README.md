@@ -19,14 +19,14 @@ Khi học xong các bài dài và nhiều kiến thức khó, học viên gặp 
 ## 4. Đóng góp của em trong nhóm
 * **Phụ trách Option:** Chịu trách nhiệm thiết kế, code UI và logic cho Option C (AI-generated Personal Notes).
 * **Đóng góp chung:** Cùng nhóm thảo luận Chặng 1, 2, 3 (chốt Hypothesis Problem, lên ý tưởng 3 options và lập bảng Human-AI Decision Table). Xây dựng layout chung (Common Context) để cả nhóm dùng chung.
-* *(Mai điền tiếp: Facilitation, observation hoặc tổng hợp feedback sau khi test).*
+* **Facilitation và Feedback:** Trực tiếp tiến hành phiên test A/B/C với bạn Linh (người dùng thử). Tổng hợp, viết tài liệu Prototype Feedback Note và Group Feedback Synthesis sau khi có kết quả từ các bạn Nam, Hoàng.
 
 ## 5. Prototype Feedback
-*(Đang cập nhật - Sẽ điền sau khi thực hiện test ở Chặng 5 và 6)*
-* **Observation từ phiên facilitate:** Đang cập nhật
-* **Ba-feedback synthesis:** Đang cập nhật
-* **Next Change:** Đang cập nhật
-* **Still Unproven:** Đang cập nhật
+*(Đã hoàn thiện sau Chặng 6)*
+* **Observation từ phiên facilitate:** Tester 3 có thói quen dùng highlight, ban đầu thấy Option C rất xịn vì tự động hoàn toàn. Nhưng khi nghĩ đến rủi ro "nhỡ AI viết sai", tester không muốn chờ AI viết xong mới đi sửa, mà đề xuất "tự sửa xóa bên này" (chỉnh sửa list highlight) trước khi cho AI viết ra bản cuối.
+* **Ba-feedback synthesis:** Khác biệt lớn giữa 3 tester: Tester 1 thích tự kéo thả (Option A) để minh bạch, Tester 2 siêu lười nên chọn Option C vô điều kiện, còn Tester 3 thích Option C nhưng lại muốn có thêm bước kiểm duyệt đầu vào (của Option B) để an tâm. Điểm chung là user luôn giằng xé giữa "tốc độ" và "quyền kiểm soát".
+* **Next Change:** Nhóm quyết định kết hợp Option B và C. Mặc định AI sẽ tự động tạo danh sách các note (tiết kiệm công sức chọn lọc), sau đó hiển thị để user "tự sửa xóa bên này" (xóa hoặc tinh chỉnh nhanh dàn ý). Khi user xác nhận, AI mới đẻ ra văn bản cuối cùng.
+* **Still Unproven:** Chưa rõ nếu bắt người dùng "sửa xóa bên này" (dù AI đã làm sẵn) thì thao tác đó có gây cảm giác "rườm rà như làm quiz" giống như phản hồi của Tester 2 về Option B hay không. Cần test lại UI để đảm bảo sự nhẹ nhàng.
 
 ## 6. AI Support Log
 *(Tham khảo file [ai-support-log.md](./ai-support-log.md) để xem chi tiết)*
